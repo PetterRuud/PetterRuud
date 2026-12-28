@@ -1,8 +1,16 @@
 ### Hi, I'm Petter 👋
 
-I build small, useful things for the web, mostly on Cloudflare Workers with React and TanStack Start, from Norway.
+I build small, useful things for the web, mostly on Cloudflare Workers with React and TanStack Start, from Norway. I also bring old PC games to the computers of today, with Godot.
 
-- 🎮 **[godot-rendezvous](https://github.com/PetterRuud/godot-rendezvous)**: join codes for Godot multiplayer, over WebRTC and a Cloudflare Worker
+**Old games, at [second-voyage](https://github.com/second-voyage)**
+
+- 🚁 **[Open Fire](https://second-voyage.github.io/openfire/)**: a low-poly remake of Return Fire (1996), alone, in split screen or online
+- 🏴‍☠️ **[Sea Legends](https://second-voyage.github.io/sea-legends/)**: the DOS pirate game of 1996 on Windows, macOS and Linux, with new graphics if you want them
+- ⛵ **[Havets Hersker](https://second-voyage.github.io/havets-hersker/)**: a remake of the 1997 strategy game about trade and war at sea
+- 🎮 **[godot-rendezvous](https://github.com/second-voyage/godot-rendezvous)**: join codes for Godot multiplayer, over WebRTC and a Cloudflare Worker
+
+**Web and apps**
+
 - ✍️ **[lexispell](https://lexispell.vercel.app)**: Bokmål, Nynorsk and English spellcheck in the browser, with Hunspell compiled to WASM
 - 🌦️ **[Hvordan er været for faen](https://w.petter.me)**: three weather services argue about tomorrow's weather
 - 📱 iOS apps: [Organized](https://lifeorganized.app) and [Comic Sans Spotted](https://comicsans.wtf)
