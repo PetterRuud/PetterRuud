@@ -4,9 +4,9 @@ I build small, useful things for the web, mostly on Cloudflare Workers with Reac
 
 **Old games, at [second-voyage](https://github.com/second-voyage)**
 
-- 🚁 **[Open Fire](https://second-voyage.github.io/openfire/)**: a low-poly remake of Return Fire (1996), alone, in split screen or online
-- 🏴‍☠️ **[Sea Legends](https://second-voyage.github.io/sea-legends/)**: the DOS pirate game of 1996 on Windows, macOS and Linux, with new graphics if you want them
-- ⛵ **[Havets Hersker](https://second-voyage.github.io/havets-hersker/)**: a remake of the 1997 strategy game about trade and war at sea
+- 🚁 **[Open Fire](https://2ndvoyage.com/open-fire/)**: a low-poly remake of Return Fire (1996), alone, in split screen or online
+- 🏴‍☠️ **[Sea Legends](https://2ndvoyage.com/sea-legends/)**: the DOS pirate game of 1996 on Windows, macOS and Linux, with new graphics if you want them
+- ⛵ **[Havets Hersker](https://2ndvoyage.com/havets-hersker/)**: a remake of the 1997 strategy game about trade and war at sea
 - 🎮 **[godot-rendezvous](https://github.com/second-voyage/godot-rendezvous)**: join codes for Godot multiplayer, over WebRTC and a Cloudflare Worker
 
 **Web and apps**
