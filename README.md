@@ -11,6 +11,7 @@ I build small, useful things for the web, mostly on Cloudflare Workers with Reac
 
 **Web and apps**
 
+- 🌿 **[Planting Matrix](https://plantingmatrix.com)**: plan garden beds and borders in the browser, and see them in every month of the year
 - ✍️ **[lexispell](https://lexispell.vercel.app)**: Bokmål, Nynorsk and English spellcheck in the browser, with Hunspell compiled to WASM
 - 🌦️ **[Hvordan er været for faen](https://w.petter.me)**: three weather services argue about tomorrow's weather
 - 📱 iOS apps: [Organized](https://lifeorganized.app) and [Comic Sans Spotted](https://comicsans.wtf)
