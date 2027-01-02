@@ -2,6 +2,8 @@
 
 I build small, useful things for the web, mostly on Cloudflare Workers with React and TanStack Start, from Norway. I also bring old PC games to the computers of today, with Godot.
 
+I have also worked on projects for [NAV](https://www.nav.no), Norway's labour and welfare administration, and [Lånekassen](https://lanekassen.no), its student loan fund.
+
 **Old games, at [second-voyage](https://github.com/second-voyage)**
 
 - 🚁 **[Open Fire](https://2ndvoyage.com/open-fire/)**: a low-poly remake of Return Fire (1996), alone, in split screen or online
